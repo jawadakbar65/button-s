@@ -1,0 +1,35 @@
+*{
+    padding: 10px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.main{
+    background: radial-gradient(pink,lightblue,pink);
+    border-radius: 20px;
+    border: 4px solid black;
+    width: 500px;
+    animation: borderGlow 2s infinite alternate;
+}
+
+@keyframes borderGlow{
+    20%{border-color: violet;}
+    50%{border-color: blue;}
+    75%{border-color: salmon;}
+    100%{border-color: darkcyan;}
+}
+
+button{
+    width: 100px;
+    border-radius: 10%/10%;
+    border: none;
+    box-shadow: inset 5px 5px 5px gray;
+    color: black;
+}
+
+button:hover{
+    background: lightcyan;
+    box-shadow: 2px 3px 0px grey;
+}
+button:focus{
+    color: blue;
+}
